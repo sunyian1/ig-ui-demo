@@ -1,0 +1,15 @@
+{
+  "name": "ig-ui-demo",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Instagram realtime messaging workbench UI demo with official Meta Messaging API backend skeleton",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/instagram-api.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
