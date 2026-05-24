@@ -1,0 +1,17 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs/temp
+*.log
+*.tmp
+.cache/
+
+# Dependencies/build artifacts if converted later
+node_modules/
+dist/
+build/
+.env
+.env.*
